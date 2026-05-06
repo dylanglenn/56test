@@ -1,0 +1,26 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/vehicles/:id"
+  method: PATCH
+  headers:
+    Content-Type: application/json
+  pathVariables:
+    id: "99"
+  body:
+    type: json
+    content: |-
+      {
+          "miles": 77000
+      }
+response:
+  statusCode: 500
+  statusText: Internal Server Error
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+          "message": "An unexpected error occurred."
+      }
+order: 3000

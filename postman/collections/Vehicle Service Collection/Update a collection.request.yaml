@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{baseUrl}}/vehicles/:id"
+method: PATCH
+pathVariables:
+  id: ""
+body:
+  type: json
+  content: ""
+examples: ./.resources/Update a collection.resources/examples
+order: 3000

@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{baseUrl}}/vehicles/:id"
+method: GET
+pathVariables:
+  id: ""
+examples: ./.resources/Retrieve a vehicle.resources/examples
+order: 2000

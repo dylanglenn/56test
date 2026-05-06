@@ -1,0 +1,26 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/vehicles"
+  method: POST
+  body:
+    type: json
+    content: |-
+      {
+          "nickName": "RIP College Fund",
+          "make": "GMC",
+          "model": "Hummer EV",
+          "year": "2026",
+          "miles": 12
+      }
+response:
+  statusCode: 400
+  statusText: Bad Request
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+          "message": "Request body missing required attribute: vin"
+      }
+order: 3000

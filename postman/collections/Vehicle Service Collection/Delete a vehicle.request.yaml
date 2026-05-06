@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{baseUrl}}/vehicles/:id"
+method: DELETE
+pathVariables:
+  id: ""
+examples: ./.resources/Delete a vehicle.resources/examples
+order: 4000

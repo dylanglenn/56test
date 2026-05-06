@@ -1,0 +1,45 @@
+$kind: collection
+description: >-
+  This collection provides a set of RESTful API endpoints for managing vehicles.
+  It covers the full lifecycle of a vehicle resource, including:
+
+
+  - **Create** – Add a new vehicle to the system (`POST /vehicles`)
+
+  - **Retrieve** – Fetch details of a specific vehicle by ID (`GET
+  /vehicles/:id`)
+
+  - **Update** – Modify an existing vehicle's information (`PATCH
+  /vehicles/:id`)
+
+  - **Delete** – Remove a vehicle from the system (`DELETE /vehicles/:id`)
+
+
+  All requests are authenticated using **JWT Bearer tokens** (HS256 algorithm),
+  ensuring secure access to the API. Use the `{{baseUrl}}` variable to configure
+  the target environment.
+auth:
+  - id: fb401b1c-875d-4c58-a40f-ad15d3f8de05
+    type: jwt
+    name: jwt auth
+    credentials:
+      payload: |
+        {
+          "iss": "https://postman-academy.com",
+          "sub": "user_123456789",
+          "aud": "my-application-client-id",
+          "exp": 1713100000,
+          "nbf": 1713096400,
+          "iat": 1713096400,
+          "jti": "8f2a1b9c-4d5e-6f7a-8b9c-0d1e2f3a4b5c",
+          "name": "Test User",
+          "email": "test_user@example.com",
+          "role": "test"
+        }
+      isSecretBase64Encoded: true
+      secret: kP8b2pL+7xR9mN6aG4yZ3eV2hV5xN8cQ1xK3rJ4jW6Y=
+      algorithm: HS256
+      addTokenTo: header
+      headerPrefix: Bearer
+      queryParamKey: token
+      header: "{}"
